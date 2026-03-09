@@ -1,0 +1,8 @@
+locators:
+  demo.title: "[data-testid='demo-title']"
+auth:
+  defaultUser: both-user
+  users:
+    both-user:
+      username: both-user
+      password: both-password

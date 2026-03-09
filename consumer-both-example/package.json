@@ -1,0 +1,19 @@
+{
+  "name": "consumer-both-example",
+  "version": "0.1.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "test": "playwright test"
+  },
+  "dependencies": {
+    "@playwright/test": "^1.52.0",
+    "service-agnostic-test-framework-api": "file:../service-agnostic-test-framework-api",
+    "service-agnostic-test-framework-core": "file:../service-agnostic-test-framework-core",
+    "service-agnostic-test-framework-ui": "file:../service-agnostic-test-framework-ui"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "typescript": "^5.8.2"
+  }
+}
